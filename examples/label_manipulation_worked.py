@@ -1,9 +1,8 @@
 """Label manipulation — WORKED example (reference solution).
 
-This is a complete, runnable solution to templates/label_manipulation.py. It is
-the one deliberate exception to the "coach-only / stubs" rule in this repo: the
-template stays empty so you can solve it yourself, and this file shows one
-worked answer to check against afterwards.
+This is a complete, runnable solution to templates/label_manipulation.py. The
+template is left empty so you can solve it yourself; this file is one worked
+answer to compare against.
 
 Run it:
 
