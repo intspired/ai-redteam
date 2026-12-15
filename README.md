@@ -6,6 +6,8 @@ header, a config block, empty function stubs with numbered TODO steps and hints,
 and a short *Detect & defend* note. No solutions are included — working them out
 is the point. Synthetic data and harmless markers only.
 
+Status: templates published; worked examples in progress.
+
 ## Templates
 
 | File | Attack |
@@ -34,7 +36,7 @@ python templates/label_manipulation.py   # reports which stubs are still empty
 ```
 
 Fill in the stubs in order; run a file any time to see progress. Each header
-notes its OWASP (ML / LLM Top 10) and MITRE ATLAS mapping.
+notes its OWASP (ML / LLM Top 10), MITRE ATLAS and Google SAIF mapping.
 
 ## References
 
