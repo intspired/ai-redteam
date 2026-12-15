@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+*.npz
+*.npy
+*.pth
+*.pt
+*.pkl
+*.joblib
+.ipynb_checkpoints/
+notebooks/
