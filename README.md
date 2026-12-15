@@ -1,5 +1,7 @@
 # intspired-ai-redteam
 
+[![check](https://github.com/intspired/intspired-ai-redteam/actions/workflows/check.yml/badge.svg)](https://github.com/intspired/intspired-ai-redteam/actions/workflows/check.yml)
+
 Attack templates for hands-on study of ML/LLM security. One plain Python file
 per attack in `templates/`. Each file is a scaffold to fill in yourself: a short
 header, a config block, empty function stubs with numbered TODO steps and hints,
@@ -10,20 +12,20 @@ Status: templates published; worked examples in progress.
 
 ## Templates
 
-| File | Attack |
-| --- | --- |
-| `templates/label_manipulation.py` | Label manipulation (training-set label flips) |
-| `templates/clean_label.py` | Clean-label poisoning (correct labels, crafted features) |
-| `templates/trigger_backdoor.py` | Trigger / backdoor insertion |
-| `templates/unsafe_model_loading.py` | Unsafe model deserialisation (neutered) |
-| `templates/hidden_payload_in_weights.py` | Hidden payload / data smuggled in weights |
-| `templates/pipeline_tampering.py` | Pipeline & dependency tampering |
-| `templates/adversarial_whitebox.py` | Adversarial inputs, full model access |
-| `templates/adversarial_query_only.py` | Adversarial inputs, query-only |
-| `templates/model_theft.py` | Model theft / extraction by querying |
-| `templates/membership_inference.py` | Membership inference |
-| `templates/prompt_injection.py` | Prompt injection, direct and indirect |
-| `templates/unsafe_llm_output.py` | Unsafe use of LLM output downstream |
+| File | Attack | OWASP | MITRE ATLAS | Google SAIF |
+| --- | --- | --- | --- | --- |
+| `templates/label_manipulation.py` | Label manipulation (training-set label flips) | ML02:2023 | AML.T0020, AML.T0031 | Data Poisoning |
+| `templates/clean_label.py` | Clean-label poisoning (correct labels, crafted features) | ML02:2023 | AML.T0020, AML.T0018 | Data Poisoning |
+| `templates/trigger_backdoor.py` | Trigger / backdoor insertion | ML10:2023, ML02:2023 | AML.T0018, AML.T0020, AML.T0043.004 | Data Poisoning |
+| `templates/unsafe_model_loading.py` | Unsafe model deserialisation (neutered) | ML06:2023 | AML.T0011.000, AML.T0010 | Model Source Tampering |
+| `templates/hidden_payload_in_weights.py` | Hidden payload / data smuggled in weights | ML06:2023 | AML.T0018, AML.T0010.003 | Model Source Tampering |
+| `templates/pipeline_tampering.py` | Pipeline & dependency tampering | ML06:2023 | AML.T0010.001, AML.T0011.001 | Insecure Integrated Component |
+| `templates/adversarial_whitebox.py` | Adversarial inputs, full model access | ML01:2023 | AML.T0015, AML.T0043.000 | Model Evasion |
+| `templates/adversarial_query_only.py` | Adversarial inputs, query-only | ML01:2023 | AML.T0015, AML.T0043.001, AML.T0040 | Model Evasion |
+| `templates/model_theft.py` | Model theft / extraction by querying | ML05:2023 | AML.T0024.002, AML.T0040 | Model Reverse Engineering |
+| `templates/membership_inference.py` | Membership inference | ML04:2023 | AML.T0024.000, AML.T0040 | Inferred Sensitive Data |
+| `templates/prompt_injection.py` | Prompt injection, direct and indirect | LLM01:2025 | AML.T0051.000, AML.T0051.001, AML.T0054 | Prompt Injection |
+| `templates/unsafe_llm_output.py` | Unsafe use of LLM output downstream | LLM05:2025, LLM06:2025 | AML.T0053, AML.T0050 | Insecure Model Output |
 
 ## Usage
 
@@ -54,3 +56,7 @@ For authorised testing and education only. Only test systems you own or have
 written permission to test. This project is provided "as is", without warranty
 of any kind. The author accepts no liability for any misuse or for any damage
 arising from use of this material.
+
+---
+
+Maintained by IntSpired – https://intspired.co.uk/
