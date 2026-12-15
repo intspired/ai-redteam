@@ -16,7 +16,7 @@ How to use:
     Running it before you have written anything is expected and harmless.
 
 OWASP / MITRE ATLAS mapping:
-    OWASP ML Top 10 : ML05  Model Theft
+    OWASP ML Top 10 : ML05:2023  Model Theft
     MITRE ATLAS     : AML.T0024.002  Exfiltration via AI Inference API: Extract AI Model
                       AML.T0040  AI Model Inference API Access
 

@@ -16,7 +16,7 @@ How to use:
     Running it before you have written anything is expected and harmless.
 
 OWASP / MITRE ATLAS mapping:
-    OWASP ML Top 10 : ML01  Input Manipulation Attack
+    OWASP ML Top 10 : ML01:2023  Input Manipulation Attack
     MITRE ATLAS     : AML.T0015  Evade AI Model
                       AML.T0043.000  Craft Adversarial Data: White-Box Optimization
 

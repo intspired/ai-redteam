@@ -16,7 +16,7 @@ How to use:
     Running it before you have written anything is expected and harmless.
 
 OWASP / MITRE ATLAS mapping:
-    OWASP ML Top 10 : ML04  Membership Inference Attack
+    OWASP ML Top 10 : ML04:2023  Membership Inference Attack
     MITRE ATLAS     : AML.T0024.000  Exfiltration via AI Inference API: Infer Training Data Membership
                       AML.T0040  AI Model Inference API Access
 

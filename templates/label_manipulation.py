@@ -16,7 +16,7 @@ How to use:
     your own imports (numpy, scikit-learn) at the top as you need them.
 
 OWASP / MITRE ATLAS mapping:
-    OWASP ML Top 10 : ML02  Data Poisoning Attack
+    OWASP ML Top 10 : ML02:2023  Data Poisoning Attack
     MITRE ATLAS     : AML.T0020  Poison Training Data
                       AML.T0031  Erode AI Model Integrity
 
