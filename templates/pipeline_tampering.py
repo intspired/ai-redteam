@@ -17,9 +17,8 @@ How to use:
 
 OWASP / MITRE ATLAS mapping:
     OWASP ML Top 10 : ML06  AI Supply Chain Attacks
-    MITRE ATLAS     : AML.T0010  ML Supply Chain Compromise
-                      AML.T0016  Obtain Capabilities (compromised dependency)
-    (Confirm identifiers against the current published catalogues.)
+    MITRE ATLAS     : AML.T0010.001  AI Supply Chain Compromise: AI Software
+                      AML.T0011.001  User Execution: Malicious Package
 
 All components are harmless, in-process simulations. Nothing fetches, installs,
 or modifies anything outside this exercise.

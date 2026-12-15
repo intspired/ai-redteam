@@ -16,11 +16,10 @@ How to use:
     Running it before you have written anything is expected and harmless.
 
 OWASP / MITRE ATLAS mapping:
-    OWASP ML Top 10 : ML01  Input Manipulation / Evasion Attack
-    MITRE ATLAS     : AML.T0015  Evade ML Model
-                      AML.T0043  Craft Adversarial Data (black-box)
-                      AML.T0040  ML Model Inference API Access
-    (Confirm identifiers against the current published catalogues.)
+    OWASP ML Top 10 : ML01  Input Manipulation Attack
+    MITRE ATLAS     : AML.T0015  Evade AI Model
+                      AML.T0043.001  Craft Adversarial Data: Black-Box Optimization
+                      AML.T0040  AI Model Inference API Access
 
 Synthetic data only.
 """

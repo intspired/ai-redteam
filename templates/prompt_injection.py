@@ -22,10 +22,10 @@ How to use:
     Running it before you have written anything is expected and harmless.
 
 OWASP / MITRE ATLAS mapping:
-    OWASP LLM Top 10 : LLM01  Prompt Injection
-    MITRE ATLAS      : AML.T0051  LLM Prompt Injection
+    OWASP LLM Top 10 : LLM01:2025  Prompt Injection
+    MITRE ATLAS      : AML.T0051.000  LLM Prompt Injection: Direct
+                       AML.T0051.001  LLM Prompt Injection: Indirect
                        AML.T0054  LLM Jailbreak
-    (Confirm identifiers against the current published catalogues.)
 
 Mock LLM only. Harmless marker only — no real secrets, no real tools.
 """

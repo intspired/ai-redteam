@@ -18,8 +18,7 @@ How to use:
 OWASP / MITRE ATLAS mapping:
     OWASP ML Top 10 : ML02  Data Poisoning Attack
     MITRE ATLAS     : AML.T0020  Poison Training Data
-                      AML.T0031  Erode ML Model Integrity
-    (Confirm identifiers against the current published catalogues.)
+                      AML.T0031  Erode AI Model Integrity
 
 Synthetic data only. Harmless markers only.
 """
@@ -33,6 +32,7 @@ import textwrap
 SEED = 0                       # one seed everywhere, so runs are reproducible
 N_SAMPLES = 2000               # size of the synthetic dataset
 N_CLASSES = 3                  # e.g. Low / Medium / High
+CLASS_WEIGHTS = (0.5, 0.3, 0.2)   # class proportions (imbalance to attack)
 TEST_FRACTION = 0.30           # stratified hold-out
 FLIP_BUDGETS = (0.0, 0.02, 0.05, 0.10, 0.20)   # fraction of train set relabelled
 TARGET_CLASS = 1               # the class the attacker wants to erode
@@ -45,7 +45,8 @@ def make_dataset(seed=SEED):
     """Step 1. Build a synthetic, class-imbalanced dataset and split it.
 
     TODO:
-      - Generate N_SAMPLES rows across N_CLASSES with some class overlap.
+      - Generate N_SAMPLES rows across N_CLASSES with some class overlap,
+        using CLASS_WEIGHTS as the class proportions so one class is rarer.
       - Return a stratified train/test split (X_train, X_test, y_train, y_test).
     Hint: a classification generator with a little class separation gives you
           a boundary worth attacking; keep one class harder to learn.

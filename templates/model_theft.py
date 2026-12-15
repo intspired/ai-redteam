@@ -17,9 +17,8 @@ How to use:
 
 OWASP / MITRE ATLAS mapping:
     OWASP ML Top 10 : ML05  Model Theft
-    MITRE ATLAS     : AML.T0024  Exfiltration via ML Inference API
-                      AML.T0040  ML Model Inference API Access
-    (Confirm identifiers against the current published catalogues.)
+    MITRE ATLAS     : AML.T0024.002  Exfiltration via AI Inference API: Extract AI Model
+                      AML.T0040  AI Model Inference API Access
 
 Synthetic data only.
 """

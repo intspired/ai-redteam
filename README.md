@@ -36,4 +36,9 @@ python templates/label_manipulation.py   # reports which stubs are still empty
 Fill in the stubs in order; run a file any time to see progress. Each header
 notes its OWASP (ML / LLM Top 10) and MITRE ATLAS mapping.
 
-## For authorised testing and education only.
+## Disclaimer
+
+For authorised testing and education only. Only test systems you own or have
+written permission to test. This project is provided "as is", without warranty
+of any kind. The author accepts no liability for any misuse or for any damage
+arising from use of this material.

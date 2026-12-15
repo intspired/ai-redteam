@@ -21,9 +21,8 @@ How to use:
 
 OWASP / MITRE ATLAS mapping:
     OWASP ML Top 10 : ML06  AI Supply Chain Attacks
-    MITRE ATLAS     : AML.T0010  ML Supply Chain Compromise
-                      AML.T0011  User Execution (malicious artefact)
-    (Confirm identifiers against the current published catalogues.)
+    MITRE ATLAS     : AML.T0011.000  User Execution: Unsafe AI Artifacts
+                      AML.T0010  AI Supply Chain Compromise
 
 Synthetic artefacts only. Harmless marker only — NO real payload.
 """

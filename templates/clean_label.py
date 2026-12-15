@@ -17,8 +17,7 @@ How to use:
 OWASP / MITRE ATLAS mapping:
     OWASP ML Top 10 : ML02  Data Poisoning Attack
     MITRE ATLAS     : AML.T0020  Poison Training Data
-                      AML.T0018  Manipulate ML Model (via training data)
-    (Confirm identifiers against the current published catalogues.)
+                      AML.T0018  Manipulate AI Model
 
 Synthetic data only. Harmless markers only.
 """

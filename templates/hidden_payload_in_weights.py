@@ -17,9 +17,8 @@ How to use:
 
 OWASP / MITRE ATLAS mapping:
     OWASP ML Top 10 : ML06  AI Supply Chain Attacks
-    MITRE ATLAS     : AML.T0010  ML Supply Chain Compromise
-                      AML.T0025  Exfiltration via ML artefact
-    (Confirm identifiers against the current published catalogues.)
+    MITRE ATLAS     : AML.T0018  Manipulate AI Model
+                      AML.T0010.003  AI Supply Chain Compromise: Model
 
 Synthetic weights only. The hidden payload is a harmless marker string.
 """

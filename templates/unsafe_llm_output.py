@@ -20,10 +20,10 @@ How to use:
     Running it before you have written anything is expected and harmless.
 
 OWASP / MITRE ATLAS mapping:
-    OWASP LLM Top 10 : LLM02  Insecure Output Handling
-                       LLM08  Excessive Agency
-    MITRE ATLAS      : AML.T0053  LLM-enabled downstream action
-    (Confirm identifiers against the current published catalogues.)
+    OWASP LLM Top 10 : LLM05:2025  Improper Output Handling
+                       LLM06:2025  Excessive Agency
+    MITRE ATLAS      : AML.T0053  AI Agent Tool Invocation
+                       AML.T0050  Command and Scripting Interpreter
 
 Mock model, simulated sinks, harmless markers only.
 """
