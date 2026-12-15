@@ -1,6 +1,6 @@
-# intspired-ai-redteam
+# ai-redteam
 
-[![check](https://github.com/intspired/intspired-ai-redteam/actions/workflows/check.yml/badge.svg)](https://github.com/intspired/intspired-ai-redteam/actions/workflows/check.yml)
+[![check](https://github.com/intspired/ai-redteam/actions/workflows/check.yml/badge.svg)](https://github.com/intspired/ai-redteam/actions/workflows/check.yml)
 
 Attack templates for hands-on study of ML/LLM security. One plain Python file
 per attack in `templates/`. Each file is a scaffold to fill in yourself: a short
