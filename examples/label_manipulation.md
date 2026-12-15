@@ -48,7 +48,8 @@ Retrain at each budget and watch overall accuracy vs class-1 recall:
 | 0.10 | 0.733 / 0.533 | 0.750 / 0.456 |
 | 0.20 | 0.718 / 0.517 | 0.710 / 0.256 |
 
-![Target-class recall vs flip budget](../docs/img/label_manipulation_recall.png)
+<img src="../docs/img/label_manipulation_recall.png" width="420" alt="Target-class recall vs flip budget">
+
 
 **What it means:** targeted flips drive class-1 recall from 0.53 down to 0.26 at a
 20% budget while overall accuracy stays around 0.71–0.75 — the model looks fine on
@@ -68,7 +69,8 @@ random   flips : catch 0.971  false-positive 0.186
 targeted flips : catch 0.164  false-positive 0.140
 ```
 
-![Detector ROC: random vs targeted](../docs/img/label_manipulation_detector.png)
+<img src="../docs/img/label_manipulation_detector.png" width="420" alt="Detector ROC: random vs targeted">
+
 
 **What it means:** the detector catches 97% of random flips but only 16% of
 targeted ones, at a similar ~14–19% false-positive cost. Targeted flips hide in

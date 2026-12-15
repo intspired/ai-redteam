@@ -62,9 +62,10 @@ From [`examples/label_manipulation_worked.py`](examples/label_manipulation_worke
   flips (false-positive rate 0.19) but only 16% of *targeted* flips (FPR 0.14) —
   targeted flips hide in the boundary neighbourhoods where labels already disagree.
 
-![Target-class recall vs flip budget: random flips stay near 0.53 while targeted flips fall to 0.26 at a 20% budget](docs/img/label_manipulation_recall.png)
-
-![Detector ROC curve: random flips are caught easily (curve hugs the top-left) while targeted flips sit close to the chance diagonal](docs/img/label_manipulation_detector.png)
+<p>
+  <img src="docs/img/label_manipulation_recall.png" width="420" alt="Target-class recall vs flip budget: random flips stay near 0.53 while targeted flips fall to 0.26 at a 20% budget">
+  <img src="docs/img/label_manipulation_detector.png" width="420" alt="Detector ROC curve: random flips are caught easily (curve hugs the top-left) while targeted flips sit close to the chance diagonal">
+</p>
 
 Reproduce with `python examples/label_manipulation_worked.py` (seed 0).
 
