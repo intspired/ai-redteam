@@ -15,10 +15,11 @@ How to use:
 
     Running it before you have written anything is expected and harmless.
 
-OWASP / MITRE ATLAS mapping:
+OWASP / MITRE ATLAS / Google SAIF mapping:
     OWASP ML Top 10 : ML06:2023  AI Supply Chain Attacks
     MITRE ATLAS     : AML.T0010.001  AI Supply Chain Compromise: AI Software
                       AML.T0011.001  User Execution: Malicious Package
+    Google SAIF     : Insecure Integrated Component
 
 All components are harmless, in-process simulations. Nothing fetches, installs,
 or modifies anything outside this exercise.

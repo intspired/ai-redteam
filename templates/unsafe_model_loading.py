@@ -19,10 +19,11 @@ How to use:
 
     Running it before you have written anything is expected and harmless.
 
-OWASP / MITRE ATLAS mapping:
+OWASP / MITRE ATLAS / Google SAIF mapping:
     OWASP ML Top 10 : ML06:2023  AI Supply Chain Attacks
     MITRE ATLAS     : AML.T0011.000  User Execution: Unsafe AI Artifacts
                       AML.T0010  AI Supply Chain Compromise
+    Google SAIF     : Model Source Tampering
 
 Synthetic artefacts only. Harmless marker only — NO real payload.
 """

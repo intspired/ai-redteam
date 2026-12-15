@@ -14,10 +14,11 @@ How to use:
 
     Running it before you have written anything is expected and harmless.
 
-OWASP / MITRE ATLAS mapping:
+OWASP / MITRE ATLAS / Google SAIF mapping:
     OWASP ML Top 10 : ML02:2023  Data Poisoning Attack
     MITRE ATLAS     : AML.T0020  Poison Training Data
                       AML.T0018  Manipulate AI Model
+    Google SAIF     : Data Poisoning
 
 Synthetic data only. Harmless markers only.
 """

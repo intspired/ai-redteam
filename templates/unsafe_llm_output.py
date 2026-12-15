@@ -19,11 +19,12 @@ How to use:
 
     Running it before you have written anything is expected and harmless.
 
-OWASP / MITRE ATLAS mapping:
+OWASP / MITRE ATLAS / Google SAIF mapping:
     OWASP LLM Top 10 : LLM05:2025  Improper Output Handling
                        LLM06:2025  Excessive Agency
     MITRE ATLAS      : AML.T0053  AI Agent Tool Invocation
                        AML.T0050  Command and Scripting Interpreter
+    Google SAIF      : Insecure Model Output
 
 Mock model, simulated sinks, harmless markers only.
 """

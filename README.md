@@ -36,6 +36,16 @@ python templates/label_manipulation.py   # reports which stubs are still empty
 Fill in the stubs in order; run a file any time to see progress. Each header
 notes its OWASP (ML / LLM Top 10) and MITRE ATLAS mapping.
 
+## References
+
+- [OWASP Machine Learning Security Top 10 (2023)](https://owasp.org/www-project-machine-learning-security-top-10/)
+- [OWASP Top 10 for LLM Applications (2025)](https://genai.owasp.org/llm-top-10/)
+- [OWASP AI Exchange](https://owaspai.org/)
+- [MITRE ATLAS](https://atlas.mitre.org/)
+- [Google Secure AI Framework (SAIF)](https://saif.google/)
+- [NIST AI 100-2, Adversarial Machine Learning: A Taxonomy and Terminology](https://doi.org/10.6028/NIST.AI.100-2e2025)
+- [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
+
 ## Disclaimer
 
 For authorised testing and education only. Only test systems you own or have

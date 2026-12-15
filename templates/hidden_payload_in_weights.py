@@ -15,10 +15,11 @@ How to use:
 
     Running it before you have written anything is expected and harmless.
 
-OWASP / MITRE ATLAS mapping:
+OWASP / MITRE ATLAS / Google SAIF mapping:
     OWASP ML Top 10 : ML06:2023  AI Supply Chain Attacks
     MITRE ATLAS     : AML.T0018  Manipulate AI Model
                       AML.T0010.003  AI Supply Chain Compromise: Model
+    Google SAIF     : Model Source Tampering
 
 Synthetic weights only. The hidden payload is a harmless marker string.
 """

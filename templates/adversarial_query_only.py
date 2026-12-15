@@ -15,11 +15,12 @@ How to use:
 
     Running it before you have written anything is expected and harmless.
 
-OWASP / MITRE ATLAS mapping:
+OWASP / MITRE ATLAS / Google SAIF mapping:
     OWASP ML Top 10 : ML01:2023  Input Manipulation Attack
     MITRE ATLAS     : AML.T0015  Evade AI Model
                       AML.T0043.001  Craft Adversarial Data: Black-Box Optimization
                       AML.T0040  AI Model Inference API Access
+    Google SAIF     : Model Evasion
 
 Synthetic data only.
 """
