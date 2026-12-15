@@ -12,7 +12,9 @@ One plain `.py` file per attack in `templates/`, matching the existing files:
 2. **Config block** — module-level constants (seeds, sizes, budgets) under a
    `# ---- Config ----` banner.
 3. **Stubs** — empty function stubs with numbered `TODO` steps and hints. Bodies
-   stay docstring-only: **no solutions, not even commented out.**
+   stay docstring-only: **no solutions, not even commented out.** A fully worked
+   solution may live in `examples/` instead (one per template), never in
+   `templates/`.
 4. **Detect & defend** — a short note at the bottom.
 5. **Stub reporter** — the shared `STEPS` / `_is_empty` / `main` block so
    `python templates/<name>.py` reports which stubs are still empty.

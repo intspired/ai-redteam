@@ -25,3 +25,10 @@ jobs:
             echo "== $f =="
             python "$f"
           done
+      - name: Run worked examples
+        run: |
+          set -e
+          for f in examples/*.py; do
+            echo "== $f =="
+            python "$f"
+          done

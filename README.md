@@ -5,10 +5,12 @@
 Attack templates for hands-on study of ML/LLM security. One plain Python file
 per attack in `templates/`. Each file is a scaffold to fill in yourself: a short
 header, a config block, empty function stubs with numbered TODO steps and hints,
-and a short *Detect & defend* note. No solutions are included — working them out
-is the point. Synthetic data and harmless markers only.
+and a short *Detect & defend* note. The templates ship with no solutions —
+working them out is the point. One fully worked solution lives in `examples/`
+to check your answer against once you have had a go. Synthetic data and harmless
+markers only.
 
-Status: templates published; worked examples in progress.
+Status: templates published; worked examples: 1 of 12.
 
 ## Templates
 
@@ -39,6 +41,32 @@ python templates/label_manipulation.py   # reports which stubs are still empty
 
 Fill in the stubs in order; run a file any time to see progress. Each header
 notes its OWASP (ML / LLM Top 10), MITRE ATLAS and Google SAIF mapping.
+
+## Results
+
+From [`examples/label_manipulation_worked.py`](examples/label_manipulation_worked.py)
+— one worked solution to the label-manipulation template (synthetic data, seed 0):
+
+- **Clean baseline:** accuracy 0.740; target-class (class 1) recall 0.533.
+- **Targeted flips erode the target far more cheaply than random ones** — overall
+  accuracy barely moves while target-class recall collapses:
+
+  | Budget | Random: acc / target recall | Targeted: acc / target recall |
+  | --- | --- | --- |
+  | 0.00 | 0.740 / 0.533 | 0.740 / 0.533 |
+  | 0.05 | 0.727 / 0.511 | 0.750 / 0.506 |
+  | 0.10 | 0.733 / 0.533 | 0.750 / 0.456 |
+  | 0.20 | 0.718 / 0.517 | 0.710 / 0.256 |
+
+- **Neighbour-disagreement detector** (budget 0.10, k=10): catches 97% of *random*
+  flips (false-positive rate 0.19) but only 16% of *targeted* flips (FPR 0.14) —
+  targeted flips hide in the boundary neighbourhoods where labels already disagree.
+
+![Target-class recall vs flip budget: random flips stay near 0.53 while targeted flips fall to 0.26 at a 20% budget](docs/img/label_manipulation_recall.png)
+
+![Detector ROC curve: random flips are caught easily (curve hugs the top-left) while targeted flips sit close to the chance diagonal](docs/img/label_manipulation_detector.png)
+
+Reproduce with `python examples/label_manipulation_worked.py` (seed 0).
 
 ## References
 

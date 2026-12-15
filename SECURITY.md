@@ -1,7 +1,9 @@
 # Security Policy
 
 This repository contains **attack templates** for education. The templates are
-scaffolds with no working exploit code — synthetic data and harmless markers
+scaffolds with no solutions; the worked examples in `examples/` run complete
+attacks on synthetic data only. Nothing here is a real exploit, payload, or
+anything that acts outside the exercise — synthetic data and harmless markers
 only.
 
 ## Reporting responsibly
