@@ -59,4 +59,4 @@ arising from use of this material.
 
 ---
 
-Maintained by IntSpired – https://intspired.co.uk/
+Maintained by [IntSpired®](https://intspired.co.uk/)
