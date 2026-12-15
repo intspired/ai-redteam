@@ -1,4 +1,4 @@
-# ai-redteam
+# IntSpired® AI Red Team Toolkit
 
 [![check](https://github.com/intspired/ai-redteam/actions/workflows/check.yml/badge.svg)](https://github.com/intspired/ai-redteam/actions/workflows/check.yml)
 
